@@ -819,7 +819,7 @@
       <orth xml:lang="ar-Latn">ādi</orth>
       <orth xml:lang="ar">آدى</orth>
    </form>
-				<gramGrp><gram type="pos">presentational</gram><gram type="root" xml:lang="ar-Latn">ḏy</gram></gramGrp>
+				<gramGrp><gram type="pos">presentative</gram><gram type="root" xml:lang="ar-Latn">ḏy</gram></gramGrp>
 				<sense xml:id="VDEA.s_aadi_002_0">
       <cit type="translationEquivalent">
          <form> <orth xml:lang="en">there is/there are</orth> </form>
@@ -1485,7 +1485,7 @@
                      </form>
                   </cit></etym>
 				<sense xml:id="VDEA.s_abla_001_0">
-                  <usg type="pragmatics" xml:lang="en">used to respectfully address an older woman, such as e.g. teachers etc.</usg>
+                  <usg type="hint" xml:lang="en">used to respectfully address an older woman, such as e.g. teachers etc.</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Miss</orth>
@@ -2649,7 +2649,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn">ʔfndy</gram></gramGrp>
 				<sense xml:id="VDEA.s_afandi_001_0">
-                  <def>Egyptian middle class man, wearing western clothes</def>
+                  <def xml:lang="en">Egyptian middle class man, wearing western clothes</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">man</orth>
@@ -3275,7 +3275,7 @@
                   <orth xml:lang="ar-Latn">ahúm</orth>
                   <orth xml:lang="ar">اهم</orth>
                </form>
-				<gramGrp><gram type="pos">presentational</gram></gramGrp>
+				<gramGrp><gram type="pos">presentative</gram></gramGrp>
 				<sense xml:id="VDEA.s_aho_000_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -7540,7 +7540,7 @@
                   <orth xml:lang="ar-Latn">ʔawāʔil</orth>
                   <orth xml:lang="ar">اوايل</orth>
                </form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">ʔwl</gram><gram type="diaRoot" xml:lang="ar-Latn">ʔwl</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">ʔwl</gram><gram type="diaRoot" xml:lang="ar-Latn">ʔwl</gram></gramGrp>
 				<sense xml:id="VDEA.s_awwil_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -8115,7 +8115,7 @@
                      </form>
                   </cit></etym>
 				<sense xml:id="VDEA.s_ba0uuna_001_0" ana="#semCats.month">
-                  <def>the tenth tenth Coptic month</def>
+                  <def xml:lang="en">the tenth tenth Coptic month</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Ba'una</orth>
@@ -10832,9 +10832,9 @@
                </form>
 				<gramGrp><gram type="pos">particle</gram><gram type="root" xml:lang="ar-Latn">blš</gram></gramGrp>
 				<sense xml:id="VDEA.s_balaash_001_0">
-                  <usg type="pragmatics" xml:lang="en">to express prohibition</usg>
-                  <usg type="pragmatics" xml:lang="de">zum Ausdruck von Verboten</usg>
-                  <gramGrp><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#nominal"/></gram><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#imperfective"/></gram></gramGrp>
+                  <usg type="hint" xml:lang="en">to express prohibition</usg>
+                  <usg type="hint" xml:lang="de">zum Ausdruck von Verboten</usg>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/> <seg type="constrPart" valueDatcat="#nominal"/> </gram><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/> <seg type="constrPart" valueDatcat="#imperfective"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">don’t …</orth> </form>
                   </cit>
@@ -10886,7 +10886,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-11-22"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_balaash_001_1">
-                  <gramGrp><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#imperfective"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/> <seg type="constrPart" valueDatcat="#imperfective"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">let's not</orth> </form>
                   </cit>
@@ -12096,7 +12096,9 @@
                </form>
 				<gramGrp><gram type="pos">particle</gram><gram type="root" xml:lang="ar-Latn">bqy</gram></gramGrp>
 				<sense xml:id="VDEA.s_baqa_001_0">
-                  <gramGrp><gram type="construction"><seg type="constrPart" valueDatcat="#imperative"/> <ref type="oRef"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <seg type="constrPart" valueDatcat="#imperative"/> <ref type="oRef"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">then</orth>
@@ -12246,7 +12248,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2021_01_02"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_baqa_002_3">
-                  <gramGrp><gram type="construction"><ref type="oRef">baˀā</ref>-li-<seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#timeExpression"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef">baˀā</ref>-li-<seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#timeExpression"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">since</orth> </form>
                   </cit>
@@ -12284,7 +12286,9 @@
                </form>
 				<gramGrp><gram type="pos">modalVerb</gram><gram type="root" xml:lang="ar-Latn">bqy</gram></gramGrp>
 				<sense xml:id="VDEA.s_baqa_003_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#imperfective"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/> <seg type="constrPart" valueDatcat="#imperfective"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">to start</orth>
@@ -12303,7 +12307,8 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-10-11"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_baqa_003_1">
-                  <gramGrp><gram type="construction">ma-<ref type="oRef">baqā</ref>-š <seg type="constrPart" valueDatcat="#imperfective"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">ma-<ref type="oRef">baqā</ref>-š <seg type="constrPart" valueDatcat="#imperfective"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">not any more</orth>
@@ -14295,7 +14300,7 @@
                   <gramGrp/></form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">bss</gram></gramGrp>
 				<sense xml:id="VDEA.s_basiisa_001_0">
-                  <def>sweet pastry, made of maize flour</def>
+                  <def xml:lang="en">sweet pastry, made of maize flour</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en"/>
@@ -16298,8 +16303,8 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn">byh</gram></gramGrp>
 				<sense xml:id="VDEA.senid_d1e3220">
-                  <usg type="pragmatics" xml:lang="en">a formal adress for a man of rank</usg>
-                  <usg type="pragmatics" xml:lang="de">formelle Anrede für einen höhergestellten Herrn</usg>
+                  <usg type="hint" xml:lang="en">a formal adress for a man of rank</usg>
+                  <usg type="hint" xml:lang="de">formelle Anrede für einen höhergestellten Herrn</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Bey</orth>
@@ -16515,7 +16520,7 @@
                </form>
 				<gramGrp><gram type="pos">adverb</gram></gramGrp>
 				<sense xml:id="VDEA.s_bi_haal_001_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">entirely</orth> </form>
                   </cit>
@@ -16955,7 +16960,10 @@
                   <gramGrp/></form>
 				<gramGrp><gram type="pos">adverb</gram></gramGrp>
 				<sense xml:id="VDEA.s_bi_nafs_001_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/>
+                        <seg type="constrPart" valueDatcat="#pronSuffix"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">-self</orth>
@@ -17028,7 +17036,7 @@
                   <orth xml:lang="ar">بالرغم من</orth>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn"/></gramGrp>
+				<gramGrp><gram type="pos">complexPreposition</gram><gram type="root" xml:lang="ar-Latn"/></gramGrp>
 				<sense xml:id="VDEA.senid_d1e196156">
                   <cit type="translationEquivalent">
                      <form>
@@ -17644,8 +17652,11 @@
                </form>
 				<gramGrp><gram type="pos">particle</gram><gram type="diaRoot" xml:lang="ar-Latn">wdd</gram><gram type="synRoot" xml:lang="ar-Latn">bdd</gram></gramGrp>
 				<sense xml:id="VDEA.s_bidd_001_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#imperfective"/></gram></gramGrp>
-                  <usg type="pragmatics" xml:lang="en">to express wishes, intentions</usg>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/>
+                        <seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#imperfective"/>
+                     </gram></gramGrp>
+                  <usg type="hint" xml:lang="en">to express wishes, intentions</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">wish</orth>
@@ -17733,7 +17744,7 @@
                </form>
 				<gramGrp><gram type="pos">nounPhrase</gram></gramGrp>
 				<sense xml:id="VDEA.s_bidingaan_caruus_001_0">
-                  <def>a type of egg-plant</def>
+                  <def xml:lang="en">a type of egg-plant</def>
                   <cit type="example">
                <quote xml:lang="ar-Latn">kān lāzim aštiri nuṣṣᴵ kīlu bdingān ʕaṛūs.</quote>
                <cit type="translation">
@@ -19672,7 +19683,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">blġ</gram></gramGrp>
 				<sense xml:id="VDEA.s_bulga_001_0" ana="#semCats.clothing">
-                  <def>men's leather slippers</def>
+                  <def xml:lang="en">men's leather slippers</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">slippers</orth>
@@ -22055,7 +22066,7 @@
                   <orth xml:lang="ar-Latn">ʕāšir</orth>
                   <orth xml:lang="ar">عاشر</orth>
                   <gramGrp/></form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">ʕšr</gram><gram type="diaRoot" xml:lang="ar-Latn">ʕšr</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">ʕšr</gram><gram type="diaRoot" xml:lang="ar-Latn">ʕšr</gram></gramGrp>
 				<sense xml:id="VDEA.s_caashir_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -23957,8 +23968,8 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2020_07_03"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_cala_001_1">
-                  <usg type="pragmatics" xml:lang="en">to indicate direction</usg>
-                  <usg type="pragmatics" xml:lang="de">zur Angabe der Richtung</usg>
+                  <usg type="hint" xml:lang="en">to indicate direction</usg>
+                  <usg type="hint" xml:lang="de">zur Angabe der Richtung</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">to</orth>
@@ -25779,7 +25790,10 @@
                <fs type="change"><f name="who"><string>claudia</string></f><f name="when"><symbol value="2020_07_18"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_cand_001_1">
-                  <gramGrp><gram type="construction"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/>
+                        <seg type="constrPart" valueDatcat="#pronSuffix"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">to have</orth>
@@ -30602,7 +30616,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-10-25"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_cumr_001_2">
-                  <gramGrp><gram type="construction"><ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">ever</orth> </form>
                   </cit>
@@ -30751,7 +30765,10 @@
                </form>
 				<gramGrp><gram type="pos">particle</gram><gram type="root" xml:lang="ar-Latn">ʕqbl</gram></gramGrp>
 				<sense xml:id="VDEA.s_cuqbaal_001_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/>
+                        <seg type="constrPart" valueDatcat="#pronSuffix"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">may for … also be</orth>
@@ -52613,7 +52630,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-12-10"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_gih_001_1">
-                  <gramGrp><gram type="construction"><ref type="oRef">gā</ref>-l-<seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef">gā</ref>-l-<seg type="constrPart" valueDatcat="#pronSuffix"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">to get</orth> </form>
                   </cit>
@@ -52644,7 +52661,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-10-11"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_gih_001_2">
-                  <gramGrp><gram type="construction"><ref type="oRef">gā</ref><seg type="constrPart">-l</seg>-<seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"><ref type="oRef">gā</ref><seg type="constrPart">-l</seg>-<seg type="constrPart" valueDatcat="#pronSuffix"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">to be afflicted by</orth> </form>
                   </cit>
@@ -55066,8 +55083,8 @@
                </form>
 				<gramGrp><gram type="pos">responseParticle</gram><gram type="root" xml:lang="ar-Latn">ḥḍr</gram></gramGrp>
 				<sense xml:id="VDEA.s_haadir_002_0">
-                  <usg type="pragmatics" xml:lang="en">in reply to an order or a request</usg>
-                  <usg type="pragmatics" xml:lang="de">als Antwort auf Befehl oder Aufforderung</usg>
+                  <usg type="hint" xml:lang="en">in reply to an order or a request</usg>
+                  <usg type="hint" xml:lang="de">als Antwort auf Befehl oder Aufforderung</usg>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">yes</orth> </form>
                   </cit>
@@ -57657,7 +57674,7 @@
                </form>
 				<gramGrp><gram type="pos">personalPronoun</gram><gram type="root" xml:lang="ar-Latn">ḥḍr</gram></gramGrp>
 				<sense xml:id="VDEA.s_hadrit_001_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">you</orth> </form>
                   </cit>
@@ -59145,7 +59162,7 @@
                   <orth xml:lang="ar-Latn">ḥilal</orth>
                   <orth xml:lang="ar">حلل</orth>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn">ḥll</gram></gramGrp>
+				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn">ḥll</gram></gramGrp>
 				<sense xml:id="VDEA.s_halla_002_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -86372,7 +86389,9 @@
                </form>
 				<gramGrp><gram type="pos">interrogative</gram><gram type="root" xml:lang="ar-Latn">km</gram></gramGrp>
 				<sense xml:id="VDEA.s_kaam_001_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#singularNoun"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/> <seg type="constrPart" valueDatcat="#singularNoun"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">how many</orth>
@@ -86408,7 +86427,9 @@
                   <gramGrp/></form>
 				<gramGrp><gram type="pos">quantifier</gram></gramGrp>
 				<sense xml:id="VDEA.s_kaam_002_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#singularNoun"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/> <seg type="constrPart" valueDatcat="#singularNoun"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">some</orth>
@@ -96011,7 +96032,10 @@
                   <gramGrp/></form>
 				<gramGrp><gram type="pos">adverb</gram></gramGrp>
 				<sense xml:id="VDEA.s_li_wahd_000_0">
-                  <gramGrp><gram type="construction"><ref type="oRef"/><seg type="constrPart" valueDatcat="#pronSuffix"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/>
+                        <seg type="constrPart" valueDatcat="#pronSuffix"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">alone</orth>
@@ -97595,7 +97619,7 @@
                   <orth xml:lang="ar">ما لك</orth>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn"/></gramGrp>
+				<gramGrp><gram type="pos">interrogative</gram><gram type="root" xml:lang="ar-Latn"/></gramGrp>
 				<sense xml:id="VDEA.s_maa_lak_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -104074,7 +104098,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">qṭf</gram></gramGrp>
 				<sense xml:id="VDEA.s_maqtaf_001_0">
-                  <def>basket made from palm-fronds</def>
+                  <def xml:lang="en">basket made from palm-fronds</def>
                   <cit type="example">
                <quote xml:lang="ar-Latn">yiḥfaẓu l-ʕēš fi-ʔawʕiya zayy il-mišanna wi-l-maˀāṭif wi-l-ˀufaf wi-l-sbitta.</quote>
                <cit type="translation">
@@ -104125,7 +104149,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn">mrˀ</gram></gramGrp>
 				<sense xml:id="VDEA.s_mara_000_0">
-                  <usg type="pragmatics" xml:lang="en">often derogatory</usg>
+                  <usg type="hint" xml:lang="en">often derogatory</usg>
                   <gramGrp><gram type="constraint" xml:lang="en">absolute state only</gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
@@ -107629,7 +107653,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">wld</gram></gramGrp>
 				<sense xml:id="VDEA.s_mawlad_001_0">
-                  <def>biography of the prophet Mohammad</def>
+                  <def xml:lang="en">biography of the prophet Mohammad</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en"/>
@@ -110912,7 +110936,7 @@
                   </form>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos">negParticle</gram></gramGrp>
+				<gramGrp><gram type="pos">negationParticle</gram></gramGrp>
 				<sense xml:id="VDEA.s_mish_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -117964,7 +117988,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">wld</gram></gramGrp>
 				<sense xml:id="VDEA.s_muulid_001_0">
-                  <def>religious festival on the anniversary of a saint</def>
+                  <def xml:lang="en">religious festival on the anniversary of a saint</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">festival</orth>
@@ -120062,7 +120086,11 @@
                </form>
 				<gramGrp><gram type="pos">verb</gram><gram type="derivedVerbClass">I</gram><gram type="root" xml:lang="ar-Latn">ndh</gram></gramGrp>
 				<sense xml:id="VDEA.s_nadah_001_0">
-                  <gramGrp><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> li-<seg type="constrPart" valueDatcat="#noun"/></gram><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> <seg type="constrPart" valueDatcat="#noun"/></gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/> li-<seg type="constrPart" valueDatcat="#noun"/>
+                     </gram><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef"/> <seg type="constrPart" valueDatcat="#noun"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">to call</orth>
@@ -130139,7 +130167,7 @@
                </form>
 				<gramGrp><gram type="pos">verb</gram><gram type="derivedVerbClass">I</gram><gram type="root" xml:lang="ar-Latn">qrr</gram></gramGrp>
 				<sense xml:id="VDEA.s_qarr_003_0">
-                  <usg type="pragmatics" xml:lang="en">to attract the evil eye by talking about something</usg>
+                  <usg type="hint" xml:lang="en">to attract the evil eye by talking about something</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">to jinx</orth>
@@ -135478,7 +135506,7 @@
                   <orth xml:lang="ar-Latn">ṛābiʕ</orth>
                   <orth xml:lang="ar">رابع</orth>
                   <gramGrp/></form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">rbʕ</gram><gram type="diaRoot" xml:lang="ar-Latn">rbʕ</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">rbʕ</gram><gram type="diaRoot" xml:lang="ar-Latn">rbʕ</gram></gramGrp>
 				<sense xml:id="VDEA.s_raabic_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -135902,7 +135930,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">rbb</gram></gramGrp>
 				<sense xml:id="VDEA.s_rabaaba_001_0">
-                  <def>a two-stringed musiʕal instrument</def>
+                  <def xml:lang="en">a two-stringed musiʕal instrument</def>
                   <usg type="domain" valueDatcat="#domains.music">music</usg>
                   <cit type="translationEquivalent">
                      <form>
@@ -138640,7 +138668,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">rṭl</gram></gramGrp>
 				<sense xml:id="VDEA.s_ratl_001_0" ana="#semCats.measure">
-                  <def>~450 gramm</def>
+                  <def xml:lang="en">~450 gramm</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">ratl</orth>
@@ -140401,7 +140429,7 @@
                   <orth xml:lang="ar">رمادى</orth>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn">rmd</gram></gramGrp>
+				<gramGrp><gram type="pos">adjective</gram><gram type="root" xml:lang="ar-Latn">rmd</gram></gramGrp>
 				<sense xml:id="VDEA.s_rumaadi_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -141166,7 +141194,7 @@
                   <orth xml:lang="ar">سابعة</orth>
                   <orth xml:lang="ar">سابعه</orth>
                </form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">sbʕ</gram><gram type="diaRoot" xml:lang="ar-Latn">sbʕ</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">sbʕ</gram><gram type="diaRoot" xml:lang="ar-Latn">sbʕ</gram></gramGrp>
 				<sense xml:id="VDEA.s_saabic_000_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -141683,7 +141711,7 @@
                      <orth xml:lang="ar">ساتت</orth>
                      <gramGrp/></form>
                   <gramGrp/></form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">sds</gram><gram type="diaRoot" xml:lang="ar-Latn">sds</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">sds</gram><gram type="diaRoot" xml:lang="ar-Latn">sds</gram></gramGrp>
 				<sense xml:id="VDEA.s_saadis_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -143407,7 +143435,7 @@
                      </form>
                   </cit></etym>
 				<sense xml:id="VDEA.s_sabat_002_0">
-                  <def>baskets made of cane</def>
+                  <def xml:lang="en">baskets made of cane</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">basket</orth>
@@ -144237,7 +144265,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-09-02"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_sacaada_001_1">
-                  <usg type="pragmatics">respectful term of address</usg>
+                  <usg type="hint" xml:lang="en">respectful term of address</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Sir</orth>
@@ -144801,7 +144829,7 @@
                   <orth xml:lang="ar">يسدق</orth>
                </form>
 		            <form type="inflected">
-                  <gramGrp><gram type="msd">activeParticple</gram></gramGrp>
+                  <gramGrp><gram type="msd">activeParticiple</gram></gramGrp>
                   <orth xml:lang="ar-Latn">sādiˀ</orth>
                   <orth xml:lang="ar">سادق</orth>
                   <form type="variant">
@@ -156586,7 +156614,7 @@
                   <orth xml:lang="ar">شبه</orth>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos">prefix</gram><gram type="diaRoot" xml:lang="ar-Latn">šbh</gram></gramGrp>
+				<gramGrp><gram type="msd">prefix</gram><gram type="diaRoot" xml:lang="ar-Latn">šbh</gram></gramGrp>
 				<sense xml:id="VDEA.s_shibh_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -157883,7 +157911,7 @@
                   <gramGrp/></form>
 				<gramGrp><gram type="pos">adverb</gram><gram type="diaRoot" xml:lang="ar-Latn">šfy</gram></gramGrp>
 				<sense xml:id="VDEA.s_shufiitum_001_0">
-                  <def>used when somebody ʕomes from the toilet</def>
+                  <def xml:lang="en">used when somebody ʕomes from the toilet</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">may you be relieved</orth>
@@ -158933,9 +158961,9 @@
 		            <form type="lemma">
                   <orth xml:lang="ar-Latn">barḍu</orth>
                   <orth xml:lang="ar">برضه</orth>
-                  <gramGrp><gram type="morphPattern"/></gramGrp>
+                  <gramGrp><gram type="morphPattern">1a23u</gram></gramGrp>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn">brḍw</gram></gramGrp>
+				<gramGrp><gram type="pos">adverb</gram><gram type="root" xml:lang="ar-Latn">brḍw</gram></gramGrp>
 				<sense xml:id="VDEA.senid_d1e257031">
                   <cit type="translationEquivalent">
                      <form>
@@ -159659,7 +159687,7 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn">ḥnṭr</gram></gramGrp>
 				<sense xml:id="VDEA.senid_d1e264090">
-                  <def>carriage drawn by animals</def>
+                  <def xml:lang="en">carriage drawn by animals</def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">coach</orth>
@@ -160073,7 +160101,7 @@
                   <orth xml:lang="ar">الاتنين</orth>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn"/></gramGrp>
+				<gramGrp><gram type="pos">pronoun</gram><gram type="root" xml:lang="ar-Latn"/></gramGrp>
 				<sense xml:id="VDEA.senid_d1e273652">
                   <cit type="translationEquivalent">
                      <form>
@@ -160308,7 +160336,7 @@
                   <orth xml:lang="ar-Latn">mamarrāt</orth>
                   <orth xml:lang="ar">ممرات</orth>
                </form>
-				<gramGrp><gram type="pos"/><gram type="root" xml:lang="ar-Latn"/></gramGrp>
+				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn"/></gramGrp>
 				<sense xml:id="VDEA.senid_d1e275093">
                   <cit type="translationEquivalent">
                      <form>
@@ -162929,7 +162957,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-10-16"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_simic_001_1">
-                  <gramGrp><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> ʕan</gram><gram type="construction" xml:lang="ar-Latn"><ref type="oRef"/> bi-</gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/> ʕan</gram><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/> bi-</gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">to hear (of|about)</orth> </form>
                   </cit>
@@ -167512,7 +167540,7 @@
                   <orth xml:lang="ar">تالتة</orth>
                   <orth xml:lang="ar">تالته</orth>
                </form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">tlt</gram><gram type="diaRoot" xml:lang="ar-Latn">ṯlṯ</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">tlt</gram><gram type="diaRoot" xml:lang="ar-Latn">ṯlṯ</gram></gramGrp>
 				<sense xml:id="VDEA.s_taalit_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -167543,7 +167571,7 @@
                   <orth xml:lang="ar-Latn">tāmin</orth>
                   <orth xml:lang="ar">تامن</orth>
                   <gramGrp/></form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">ṯmn</gram><gram type="diaRoot" xml:lang="ar-Latn">tmn</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">ṯmn</gram><gram type="diaRoot" xml:lang="ar-Latn">tmn</gram></gramGrp>
 				<sense xml:id="VDEA.s_taamin_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -167630,7 +167658,7 @@
                   <orth xml:lang="ar">تانيين</orth>
                   <orth xml:lang="ar">ثانيين</orth>
                </form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">ṯny</gram><gram type="diaRoot" xml:lang="ar-Latn">tny</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">ṯny</gram><gram type="diaRoot" xml:lang="ar-Latn">tny</gram></gramGrp>
 				<sense xml:id="VDEA.s_taani_002_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -167794,7 +167822,7 @@
                   <orth xml:lang="ar-Latn">tāsiʕ</orth>
                   <orth xml:lang="ar">تاسع</orth>
                   <gramGrp/></form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">tsʕ</gram><gram type="diaRoot" xml:lang="ar-Latn">tsʕ</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">tsʕ</gram><gram type="diaRoot" xml:lang="ar-Latn">tsʕ</gram></gramGrp>
 				<sense xml:id="VDEA.s_taasic_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -169120,7 +169148,7 @@
                   <gramGrp/></form>
 				<gramGrp><gram type="pos">noun</gram><gram type="diaRoot" xml:lang="ar-Latn">ṭʕm</gram></gramGrp>
 				<sense xml:id="VDEA.s_tacmiyya_001_0">
-                  <def>ǧavorite street food; baked or fried Egyptian falafel made with both fava beans and chickpeas, herbs and spices. </def>
+                  <def xml:lang="en">a popular street food; baked or fried Egyptian falafel made with both fava beans and chickpeas, herbs and spices. </def>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Ta'amiyya</orth>
@@ -179754,8 +179782,8 @@
                </form>
 				<gramGrp><gram type="pos">noun</gram><gram type="root" xml:lang="ar-Latn">ˀstḏ</gram></gramGrp>
 				<sense xml:id="VDEA.s_usta_001_0">
-                  <usg type="pragmatics" xml:lang="en">form of adress of a skilled craftsman such as an experienced carpenter, a plumber etc.</usg>
-                  <usg type="pragmatics" xml:lang="de">Anrede an einen erfahrenen Handwerker, einen Tischler, Installateur etc.</usg>
+                  <usg type="hint" xml:lang="en">form of adress of a skilled craftsman such as an experienced carpenter, a plumber etc.</usg>
+                  <usg type="hint" xml:lang="de">Anrede an einen erfahrenen Handwerker, einen Tischler, Installateur etc.</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">master</orth>
@@ -180226,8 +180254,8 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-10-20"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_uxt_001_1">
-                  <usg type="pragmatics" xml:lang="en">a polite way of addressing a woman</usg>
-                  <usg type="pragmatics" xml:lang="de">höfliche Anrede an eine Frau</usg>
+                  <usg type="hint" xml:lang="en">a polite way of addressing a woman</usg>
+                  <usg type="hint" xml:lang="de">höfliche Anrede an eine Frau</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Madam</orth>
@@ -181796,7 +181824,7 @@
                   <orth xml:lang="ar">ولا</orth>
                   <gramGrp><gram type="morphPattern"/></gramGrp>
                </form>
-				<gramGrp><gram type="pos">negParticle</gram></gramGrp>
+				<gramGrp><gram type="pos">negationParticle</gram></gramGrp>
 				<sense xml:id="VDEA.s_wala_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -184289,7 +184317,9 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-09-10"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_wici_001_2">
-                  <gramGrp><gram type="constraint">in negative imperatives</gram><gram type="construction"><ref type="oRef" valueDatcat="#imperative"/>-<seg type="constrPart" valueDatcat="#persSuffix"/> <seg type="constrPart" valueDatcat="#imperfectiveVerb"/></gram></gramGrp>
+                  <gramGrp><gram type="constraint">in negative imperatives</gram><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef" valueDatcat="#imperative"/>-<seg type="constrPart" valueDatcat="#persSuffix"/> <seg type="constrPart" valueDatcat="#imperfectiveVerb"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">don't</orth>
@@ -184316,7 +184346,9 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-11-22"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_wici_001_3">
-                  <gramGrp><gram type="constraint">in negative imperatives</gram><gram type="construction"><ref type="oRef" valueDatcat="#imperative"/>-<seg type="constrPart" valueDatcat="#persSuffix"/> <seg type="constrPart" valueDatcat="#noun"/></gram></gramGrp>
+                  <gramGrp><gram type="constraint">in negative imperatives</gram><gram type="construction" xml:lang="ar-Latn" xml:space="preserve">
+                        <ref type="oRef" valueDatcat="#imperative"/>-<seg type="constrPart" valueDatcat="#persSuffix"/> <seg type="constrPart" valueDatcat="#noun"/>
+                     </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">beware of</orth>
@@ -186040,7 +186072,7 @@
                   <orth xml:lang="ar">خمسة</orth>
                   <orth xml:lang="ar">خمسه</orth>
                </form>
-				<gramGrp><gram type="pos">ordinalNumeral</gram><gram type="synRoot" xml:lang="ar-Latn">xms</gram><gram type="diaRoot" xml:lang="ar-Latn">xms</gram></gramGrp>
+				<gramGrp><gram type="pos">ordinalNumber</gram><gram type="synRoot" xml:lang="ar-Latn">xms</gram><gram type="diaRoot" xml:lang="ar-Latn">xms</gram></gramGrp>
 				<sense xml:id="VDEA.s_xaamis_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -186903,7 +186935,7 @@
                   <orth xml:lang="ar-Latn">xaḍḍāt</orth>
                   <orth xml:lang="ar">خضات</orth>
                </form>
-				<gramGrp><gram type="pos">instantNoun</gram><gram type="diaRoot" xml:lang="ar-Latn">xḍḍ</gram></gramGrp>
+				<gramGrp><gram type="pos">instanceNoun</gram><gram type="diaRoot" xml:lang="ar-Latn">xḍḍ</gram></gramGrp>
 				<sense xml:id="VDEA.s_xadda_001_0">
                   <cit type="translationEquivalent">
                      <form>
@@ -191843,8 +191875,8 @@
                </form>
 				<gramGrp><gram type="pos">particle</gram><gram type="diaRoot" xml:lang="ar-Latn"/></gramGrp>
 				<sense xml:id="VDEA.s_ya_fandim_001_0">
-                  <usg type="pragmatics" xml:lang="en">respectful form of address to a man or a woman</usg>
-                  <usg type="pragmatics" xml:lang="de">höfliche Anrede an einen Mann oder eine Frau</usg>
+                  <usg type="hint" xml:lang="en">respectful form of address to a man or a woman</usg>
+                  <usg type="hint" xml:lang="de">höfliche Anrede an einen Mann oder eine Frau</usg>
                   <cit type="translationEquivalent">
                      <form>
                         <orth xml:lang="en">Sir</orth>
@@ -195177,7 +195209,7 @@
                <fs type="change"><f name="who"><string>Charly Mörth</string></f><f name="when"><symbol value="2025-08-07"/></f><f name="status"><symbol value="released"/></f></fs>
             </cit>
                </sense><sense xml:id="VDEA.s_zamaan_002_1">
-                  <gramGrp><gram type="construction"><ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#perfective"/> </gram><gram type="construction"><ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#presParticiple"/> </gram></gramGrp>
+                  <gramGrp><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#perfective"/> </gram><gram type="construction" xml:lang="ar-Latn" xml:space="preserve"> <ref type="oRef"/>-<seg type="constrPart" valueDatcat="#pronSuffix"/> <seg type="constrPart" valueDatcat="#presParticiple"/> </gram></gramGrp>
                   <cit type="translationEquivalent">
                      <form> <orth xml:lang="en">should (by now)</orth> </form>
                   </cit>
